@@ -1,5 +1,5 @@
 {
-  "name": "@just-every/mcp-screenshot-website-fast",
+  "name": "@iflow-mcp/mcp-screenshot-website-fast",
   "version": "0.1.25",
   "description": "Fast screenshot capture tool for web pages - optimized for Claude Vision API",
   "main": "dist/index.js",
